@@ -1,0 +1,69 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Admin — Imported Opportunities</title>
+    <link rel="stylesheet" href="/style.css">
+    <style>
+      .admin-list { max-width:1000px;margin:24px auto;padding:16px }
+      .admin-item { border:1px solid #eee;padding:12px;border-radius:6px;margin-bottom:10px;background:#fff }
+      .admin-controls { margin-top:8px }
+      label{display:block}
+    </style>
+  </head>
+  <body>
+    <div class="admin-list">
+      <a href="/">← Home</a>
+      <h1>Imported Opportunities</h1>
+      <div id="items"></div>
+    </div>
+
+    <script>
+      async function load(){
+        const r = await fetch('/api/admin/imports'); const j = await r.json();
+        const container = document.getElementById('items'); container.innerHTML = '';
+        for (const it of (j.imported||[])){
+          const d = document.createElement('div'); d.className='admin-item';
+          d.innerHTML = `<div><strong>${it.title||it.link}</strong> <div style="font-size:0.9em">source: ${it.source||it.domain||''} — discovered: ${it.discovered||''}</div></div>`;
+          const form = document.createElement('div'); form.innerHTML = `
+            <label>Title <input name="title" value="${(it.title||'').replace(/"/g,'&quot;')}"></label>
+            <label>Link <input name="link" value="${(it.link||'').replace(/"/g,'&quot;')}"></label>
+            <label>Source <input name="source" value="${(it.source||it.domain||'').replace(/"/g,'&quot;')}"></label>
+            <label>Date <input name="date" value="${it.date||''}" placeholder="YYYY-MM-DD"></label>
+            <div class="admin-controls">
+              <button class="save">Save</button>
+              <button class="del">Delete</button>
+              <button class="imp">Import</button>
+              <span class="status" style="margin-left:8px"></span>
+            </div>`;
+          d.appendChild(form);
+          container.appendChild(d);
+
+          form.querySelector('.save').addEventListener('click', async () => {
+            const title = form.querySelector('[name=title]').value.trim();
+            const link = form.querySelector('[name=link]').value.trim();
+            const source = form.querySelector('[name=source]').value.trim();
+            const date = form.querySelector('[name=date]').value.trim();
+            const body = { id: it.id, title, link, source, date };
+            const res = await fetch('/api/admin/imports/update', { method: 'POST', headers: {'Content-Type':'application/json'}, body: JSON.stringify(body) });
+            const j2 = await res.json(); form.querySelector('.status').textContent = j2.ok ? 'Saved' : ('Error');
+          });
+
+          form.querySelector('.del').addEventListener('click', async () => {
+            if (!confirm('Delete this imported item?')) return;
+            const res = await fetch('/api/admin/imports/delete', { method: 'POST', headers: {'Content-Type':'application/json'}, body: JSON.stringify({ id: it.id }) });
+            const j2 = await res.json(); if (j2.ok){ load(); } else alert('Delete failed');
+          });
+
+          form.querySelector('.imp').addEventListener('click', async () => {
+            const t = form.querySelector('[name=date]').value.trim();
+            const res = await fetch('/api/admin/imports/import', { method: 'POST', headers: {'Content-Type':'application/json'}, body: JSON.stringify({ id: it.id, type: 'opportunity', date: t }) });
+            const j2 = await res.json(); form.querySelector('.status').textContent = j2.ok ? 'Imported' : ('Error: '+(j2.error||''));
+          });
+        }
+      }
+      load();
+    </script>
+  </body>
+</html>

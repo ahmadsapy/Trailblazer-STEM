@@ -1,0 +1,151 @@
+[
+  {
+    "id": 1000001,
+    "type": "opportunity",
+    "name": "CSU East Bay - Admission Events",
+    "area": "CSU East Bay",
+    "description": "Admission events and news from CSU East Bay",
+    "link": "https://www.csueastbay.edu/visit/admission-events.html",
+    "date": null
+  },
+  {
+    "id": 1000002,
+    "type": "opportunity",
+    "name": "Skyline College - Events",
+    "area": "Skyline College",
+    "description": "Events listings and conferences",
+    "link": "https://events.skylinecollege.edu/",
+    "date": null
+  },
+  {
+    "id": 1000003,
+    "type": "opportunity",
+    "name": "Fremont College - Careers & Articles",
+    "area": "Fremont College",
+    "description": "Career resources and articles",
+    "link": "https://fremont.edu/how-to-write-the-perfect-e-mail-that-lands-you-the-perfect-job/",
+    "date": null
+  }
+  ,
+  {
+    "id": 2000001,
+    "type": "event",
+    "name": "Study Group: Genetics",
+    "area": "Chabot College",
+    "description": "Weekly study session for Genetics course.",
+    "link": "",
+    "date": "2025-09-16T18:00:00.000Z",
+    "attendees": [101, 102]
+  },
+  {
+    "id": 2000002,
+    "type": "event",
+    "name": "Research Meeting: AI Lab",
+    "area": "CSU East Bay",
+    "description": "Undergrad research group meeting.",
+    "link": "",
+    "date": "2025-09-18T16:00:00.000Z",
+    "attendees": [102]
+  },
+  {
+    "id": 2000003,
+    "type": "event",
+    "name": "Counseling: Transfer Review",
+    "area": "Chabot College",
+    "description": "One-on-one transfer planning with counselor.",
+    "link": "",
+    "date": "2025-09-20T14:00:00.000Z",
+    "attendees": [103]
+  }
+  ,
+  {
+    "id": 2000004,
+    "type": "event",
+    "name": "Biology Seminar: CRISPR",
+    "area": "UC Berkeley",
+    "description": "Guest lecture on CRISPR applications.",
+    "link": "https://www.berkeley.edu/events/crispr-seminar",
+    "date": "2025-09-22T12:00:00.000Z",
+    "attendees": [6]
+  },
+  {
+    "id": 2000005,
+    "type": "event",
+    "name": "Hack Night: Web Apps",
+    "area": "San Jose State University",
+    "description": "Evening hack session for web app projects.",
+    "link": "https://sjsu.edu/events/hack-night",
+    "date": "2025-09-24T18:30:00.000Z",
+    "attendees": [5,101]
+  },
+  {
+    "id": 2000006,
+    "type": "event",
+    "name": "Career Panel: Tech Internships",
+    "area": "San Francisco",
+    "description": "Panel of local tech recruiters and interns.",
+    "link": "https://techpipeline.org/events/career-panel",
+    "date": "2025-09-26T17:00:00.000Z",
+    "attendees": []
+  },
+  {
+    "id": 2000007,
+    "type": "event",
+    "name": "Math Workshop: Linear Algebra",
+    "area": "Chabot College",
+    "description": "Problem solving workshop for Linear Algebra.",
+    "link": "",
+    "date": "2025-09-28T16:00:00.000Z",
+    "attendees": [101,301]
+  },
+  {
+    "id": 2000008,
+    "type": "event",
+    "name": "Undergrad Research Panel",
+    "area": "CSU East Bay",
+    "description": "Students present research opportunities.",
+    "link": "https://www.csueastbay.edu/events/research-panel",
+    "date": "2025-10-02T15:00:00.000Z",
+    "attendees": [102]
+  },
+  {
+    "id": 2000009,
+    "type": "event",
+    "name": "Volunteer: Museum Science Night",
+    "area": "Fremont",
+    "description": "Volunteer to run K-12 demos.",
+    "link": "https://fremontmuseum.org/events/science-night",
+    "date": "2025-10-05T18:00:00.000Z",
+    "attendees": [302]
+  },
+  {
+    "id": 2000010,
+    "type": "event",
+    "name": "Data Science Meetup",
+    "area": "San Francisco State University",
+    "description": "Networking and lightning talks.",
+    "link": "https://sfsu.edu/events/ds-meetup",
+    "date": "2025-10-08T17:30:00.000Z",
+    "attendees": [7]
+  },
+  {
+    "id": 2000011,
+    "type": "event",
+    "name": "Biotech Industry Night",
+    "area": "Palo Alto",
+    "description": "Meet biotech startups.",
+    "link": "https://palomeetups.org/biotech-night",
+    "date": "2025-10-12T18:00:00.000Z",
+    "attendees": []
+  },
+  {
+    "id": 2000012,
+    "type": "event",
+    "name": "AI Research Talk: Ethics",
+    "area": "Berkeley",
+    "description": "Panel on ethical AI research.",
+    "link": "https://berkeley.ai/events/ethics-talk",
+    "date": "2025-10-15T14:00:00.000Z",
+    "attendees": [6,102]
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "id": 501,
+    "title": "CSU East Bay: Undergraduate Research Opportunities",
+    "content": "Looking for undergrads interested in AI research this semester. Stipends available for selected projects. Apply by Oct 1.",
+    "source": "CSU East Bay",
+    "link": "https://www.csueastbay.edu/research/undergrad-ai",
+    "date": "2025-09-10T10:00:00.000Z"
+  },
+  {
+    "id": 502,
+    "title": "Chabot College Study Jam",
+    "content": "Weekly study jam for Math & Biology. Tutors available every Thursday evening.",
+    "source": "Chabot College",
+    "link": "https://chabot.edu/events/study-jam",
+    "date": "2025-09-08T18:00:00.000Z"
+  },
+  {
+    "id": 503,
+    "title": "Volunteer: Fremont Museum Science Night",
+    "content": "Volunteers needed to run demos for K-12 students at Fremont Museum on Oct 5.",
+    "source": "Fremont Museum",
+    "link": "https://fremontmuseum.org/events/science-night",
+    "date": "2025-09-12T09:00:00.000Z"
+  }
+]

@@ -1,0 +1,134 @@
+/* Bubbly search input style */
+.bubbly-search {
+  background: linear-gradient(135deg, #f7f7fa 60%, #e0f7fa 100%);
+  border-radius: 2em;
+  box-shadow: 0 4px 16px rgba(0,50,98,0.10);
+  padding: 0.3em 1.1em;
+  margin-bottom: 0.2em;
+  display: flex;
+  align-items: center;
+}
+.bubbly-search input {
+  border: none;
+  background: transparent;
+  outline: none;
+  font-size: 1.1em;
+  width: 100%;
+  padding: 0.7em 0;
+  border-radius: 2em;
+}
+/* Starter CSS for a modern, clean look */
+body {
+  font-family: 'Baloo 2', system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  background: #f7f7f9;
+  color: #222;
+  margin: 0;
+  padding: 0;
+}
+
+header, footer {
+  background: #222;
+  color: #fff;
+  padding: 1rem;
+  text-align: center;
+}
+
+main {
+  max-width: 800px;
+  margin: 2rem auto;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+  padding: 2rem;
+}
+
+h1, h2, h3 {
+  color: #2a4d7a;
+}
+
+a {
+  color: #1a73e8;
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+
+button, input[type="submit"] {
+  background: #1a73e8;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+button:hover, input[type="submit"]:hover {
+  background: #1558b0;
+}
+
+/* Add more styles as needed */
+
+/* Square / Schudle theme additions */
+.square-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fill, minmax(180px, 1fr));
+  gap:12px;
+}
+/* Square card base style */
+.square-card{
+  background: linear-gradient(180deg, #ffffff 0%, #f3f6fb 100%);
+  border-radius:16px;
+  padding:16px;
+  border:1px solid rgba(30,40,60,0.06);
+  box-shadow:0 6px 14px rgba(10,30,80,0.04);
+  min-height:160px;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  transition: box-shadow 0.2s, transform 0.2s;
+}
+.square-card:hover {
+  box-shadow:0 10px 24px rgba(10,30,80,0.10);
+  transform: translateY(-2px) scale(1.03);
+}
+
+/* Bubbly contact style */
+.contact-bubble {
+  background: linear-gradient(135deg, #f3f6fb 60%, #e0f7fa 100%);
+  border: 2px solid #b2ebf2;
+  box-shadow: 0 8px 24px rgba(0,180,216,0.08);
+  border-radius: 24px;
+  padding: 18px 16px;
+  min-height: 120px;
+  margin-bottom: 2px;
+  position: relative;
+}
+.contact-avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.3em;
+  font-weight: bold;
+  color: #fff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  margin-right: 8px;
+  border: 2px solid #fff;
+  background: #b2ebf2;
+}
+.square-card h4{margin:0 0 6px 0;color:#153e75}
+.square-block{
+  background:#fff;border-radius:8px;padding:12px;border:1px solid #eee;box-shadow:0 4px 10px rgba(0,0,0,0.03);
+}
+
+/* compact live item style */
+.live-item{border:1px solid #eee;padding:8px;border-radius:6px;margin-bottom:8px;background:#fff}
+
+@media (max-width:800px){
+  .container{margin:12px}
+  .square-card{height:140px}
+}
